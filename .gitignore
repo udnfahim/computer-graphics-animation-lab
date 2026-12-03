@@ -1,0 +1,63 @@
+# Build directories and compiled artifacts
+build/
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+*.dSYM/
+
+# Compiled binaries inside source directories (e.g. VS Code active-file builds)
+labs/**/*
+!labs/**/
+!labs/**/*.cpp
+!labs/**/*.c
+!labs/**/*.h
+!labs/**/*.hpp
+!labs/**/*.md
+!labs/**/*.txt
+
+assignments/**/*
+!assignments/**/
+!assignments/**/*.cpp
+!assignments/**/*.c
+!assignments/**/*.h
+!assignments/**/*.hpp
+!assignments/**/*.md
+!assignments/**/*.txt
+
+projects/**/*
+!projects/**/
+!projects/**/.gitkeep
+!projects/**/*.cpp
+!projects/**/*.c
+!projects/**/*.h
+!projects/**/*.hpp
+!projects/**/*.md
+!projects/**/*.txt
+
+tests/**/*
+!tests/**/
+!tests/**/*.cpp
+!tests/**/*.c
+!tests/**/*.h
+!tests/**/*.hpp
+!tests/**/*.md
+!tests/**/*.txt
+
+# Temporary and log files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/*
+!.vscode/tasks.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
