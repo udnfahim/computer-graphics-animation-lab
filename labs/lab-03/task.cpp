@@ -1,3 +1,4 @@
+// Combines transformed cubes into a 3D F shape with three view modes.
 #ifdef __APPLE__
 #include <GLUT/glut.h>
 #else

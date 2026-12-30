@@ -1,3 +1,4 @@
+// Minimal animated wireframe teapot used to check the GLUT setup.
 #include <GL/glut.h>
 
 float angle = 0.0f;

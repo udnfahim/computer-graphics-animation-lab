@@ -18,15 +18,19 @@ Repository for lab practices, assignments, and projects for the **Computer Graph
 │   └── assignment-01/
 │       └── student-2023200000738.cpp
 ├── labs/
-│   ├── lab-01/
+│   ├── lab-02/
 │   │   ├── practice.cpp
 │   │   ├── shape.cpp
 │   │   └── triangle.cpp
-│   ├── lab-02/
+│   ├── lab-03/
 │   │   ├── cube.cpp
-│   │   └── task.cpp
-│   └── lab-03/
-│       └── table.cpp
+│   │   ├── dda2.cpp
+│   │   ├── task.cpp
+│   │   └── triangle.cpp
+│   ├── lab-04/table.cpp
+│   ├── lab-05/dda2.cpp
+│   ├── lab-06/Cylinder and Jack complex object.cpp
+│   └── lab-07/Lab 7 Viewing Transformation.cpp
 ├── projects/
 │   └── .gitkeep
 └── tests/
@@ -37,12 +41,13 @@ Repository for lab practices, assignments, and projects for the **Computer Graph
 
 | Category | File | Description |
 | --- | --- | --- |
-| Lab 01 | `labs/lab-01/practice.cpp` | 2D intersecting red lines (`GL_LINES`) |
-| Lab 01 | `labs/lab-01/triangle.cpp` | 2D red triangle (`GL_TRIANGLES`) |
-| Lab 01 | `labs/lab-01/shape.cpp` | 2D triangle, quad, and line strip |
-| Lab 02 | `labs/lab-02/cube.cpp` | 3D colored cube with axis rotation (`a`-`f`, `q`/`Esc`) |
-| Lab 02 | `labs/lab-02/task.cpp` | 3D `'F'` shape built from scaled cubes with view modes (`a`/`b`/`c`, `q`/`Esc`) |
-| Lab 03 | `labs/lab-03/table.cpp` | 3D table built from scaled cubes with fixed-point rotation (`a`-`f`, `q`/`Esc`) |
+| Lab 02 | `practice.cpp`, `shape.cpp`, `triangle.cpp` | 2D lines and basic shapes |
+| Lab 03 | `cube.cpp`, `task.cpp` | 3D cube and composite F shape |
+| Lab 03 | `dda2.cpp`, `triangle.cpp` | DDA line and triangle rasterization |
+| Lab 04 | `table.cpp` | Composite 3D table and fixed-point rotation |
+| Lab 05 | `dda2.cpp` | DDA line practice |
+| Lab 06 | `Cylinder and Jack complex object.cpp` | Composite table, fan, and jack |
+| Lab 07 | `Lab 7 Viewing Transformation.cpp` | Camera movement with `gluLookAt` |
 | Assignment 01 | `assignments/assignment-01/student-2023200000738.cpp` | Interactive 3D 3x3x3 Rubik's Cube (27 sub-cubes) |
 | Test | `tests/main.cpp` | Animated cyan wireframe teapot (`glutWireTeapot`) |
 | Projects | `projects/` | Course projects directory |

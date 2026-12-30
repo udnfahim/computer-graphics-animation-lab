@@ -1,3 +1,4 @@
+// Builds a colored 3D cube from quads and rotates it by keyboard input.
 #include <GL/glut.h>
 
 

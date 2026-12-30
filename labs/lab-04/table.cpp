@@ -1,3 +1,4 @@
+// Assembles a 3D table from scaled cubes and rotates it around a fixed point.
 #include <GL/freeglut.h>
 
 

@@ -1,3 +1,4 @@
+// Demonstrates triangles, quads, and line strips in one 2D scene.
 #include <GL/glut.h>
 
 

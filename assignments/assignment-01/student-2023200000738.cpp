@@ -1,3 +1,4 @@
+// Interactive Rubik cube assignment with object rotation, translation, and zoom.
 #include <GL/freeglut.h>
 #include <stdlib.h>
 
